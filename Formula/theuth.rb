@@ -1,23 +1,23 @@
 class Theuth < Formula
   desc "Harness that does things for the user"
   homepage "https://theuth.io/"
-  version "2.42.0"
+  version "2.42.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://s3.rwx.dev/theuth/releases/2.42.0/theuth_2.42.0_macos-aarch64.tar.gz"
-      sha256 "bd373e5d3c08f0a6084284fcbf39e1c97410177163c6f36d7f80328636d2fed0"
+      url "https://s3.rwx.dev/theuth/releases/2.42.1/theuth_2.42.1_macos-aarch64.tar.gz"
+      sha256 "20a5e32e2a9497afce137494669cf364fc66be5c561b975a18f819c0c2015cfb"
     end
   end
   on_linux do
     on_arm do
-      url "https://s3.rwx.dev/theuth/releases/2.42.0/theuth_2.42.0_linux-aarch64.tar.gz"
-      sha256 "b65a61e3ea88dcd72f03348548f19f0054cf2ec8dca66f2b5e414d3ad8fb7118"
+      url "https://s3.rwx.dev/theuth/releases/2.42.1/theuth_2.42.1_linux-aarch64.tar.gz"
+      sha256 "38a29ae232bb4eabbc54e6747ce9bbdb405195c3f5fb4db0456eb7198d2096b7"
     end
     on_intel do
-      url "https://s3.rwx.dev/theuth/releases/2.42.0/theuth_2.42.0_linux-x86_64.tar.gz"
-      sha256 "5544a54c3aa5469be804f6dc1697cad73c166c50514e5d2a554dd5ee901533a8"
+      url "https://s3.rwx.dev/theuth/releases/2.42.1/theuth_2.42.1_linux-x86_64.tar.gz"
+      sha256 "b899626c444be85e64ca9d93ffc56648b0ce0d4f1580993cf7854d244dabc98c"
     end
   end
 
