@@ -1,6 +1,6 @@
 cask "theuth" do
-  version "2.49.2"
-  sha256 "f84f8b0e0592e5df9aef8fb1e93697d66e7f1dbfcb08085f0ee306a3471378d6"
+  version "2.50.3"
+  sha256 "3c0c1d311324fb21b403db527bf028c2d4736be7ca0ac30f9b253e317c6d7aef"
 
   url "https://s3.rwx.dev/theuth/releases/#{version}/theuth_#{version}_macos-aarch64.dmg"
   name "theuth"
